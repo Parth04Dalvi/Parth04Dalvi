@@ -34,8 +34,8 @@
 ```yaml
 name: Parth Dalvi
 education:
-  - M.S. in Computer Science @ Purdue University (GPA: 3.89/4.0)
-  - B.Tech in Computer Science @ University of Pune (GPA: 8.59/10)
+  - M.S. in Computer Science @ Purdue University
+  - B.Tech in Computer Science @ University of Pune
 location: Atlanta, GA (Open to Relocation & Remote)
 focus_areas:
   - Distributed Systems & Cloud Infrastructure
